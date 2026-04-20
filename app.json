@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "PlantWatch",
+    "slug": "plantwatch",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "plantwatch",
+    "userInterfaceStyle": "automatic",
+    "splash": { "resizeMode": "contain", "backgroundColor": "#f0faf4" },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourname.plantwatch"
+    },
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#f0faf4" },
+      "package": "com.yourname.plantwatch",
+      "permissions": ["RECEIVE_BOOT_COMPLETED", "VIBRATE"]
+    },
+    "plugins": [
+      ["expo-notifications", {
+        "icon": "./assets/notification-icon.png",
+        "color": "#289665"
+      }]
+    ]
+  }
+}
